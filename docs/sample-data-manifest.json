@@ -1,0 +1,34 @@
+{
+  "manifest_version": 1,
+  "policy": "Only authentic owner-supplied or independently verifiable source files are included. No synthetic data is labeled as real.",
+  "samples": [
+    {
+      "path": "examples/data/wrg/规则排布测试-甲子_map_S1_Mapping_powerdensity.wrg",
+      "format": "WRG",
+      "provenance": "Supplied by the project owner in the ChatGPT conversation; copied byte-for-byte.",
+      "header_tokens": ["204", "239", "39401132.0", "2493076.0", "50"],
+      "grid_dimensions_as_declared": [204, 239],
+      "grid_point_records": 48756,
+      "bytes": 13749236,
+      "sha256": "49521c6f7ab49638f8ca2871b756c496b548c212f5f72533b03ed2e455a52f3c",
+      "redistribution": "Not asserted. Confirm ownership, confidentiality and permission before public redistribution."
+    },
+    {
+      "path": "examples/data/wrg/yhf_sslw_test_DefaultSimulation (2)_map_S1_Mapping(1)_80m_powerdensity.wrg",
+      "format": "WRG",
+      "provenance": "Supplied by the project owner in the ChatGPT conversation; copied byte-for-byte.",
+      "header_tokens": ["221", "176", "38341708.0", "2803479.0", "100"],
+      "grid_dimensions_as_declared": [221, 176],
+      "grid_point_records": 38896,
+      "bytes": 10968716,
+      "sha256": "4ca4ac60f75cd7881afda890dd30e1dbb4cd55278534886241f369d9809fe4b2",
+      "redistribution": "Not asserted. Confirm ownership, confidentiality and permission before public redistribution."
+    }
+  ],
+  "not_bundled": ["TAB", "OWC", "OMWC", "LIB", "GWC", "PWC", "RSF", "WWR", "WWF", "MAP", "BNA", "GRD", "ASC", "GeoTIFF", "SHP", "GeoJSON", "GPKG", "NetCDF", "GRIB", "HDF5", "WTG", "POW", "CSV", "TXT", "DAT", "SRW"],
+  "notes": [
+    "A file format appearing in the format catalogue does not mean a fixture or parser is implemented.",
+    "CSV and SRW examples are documented by NLR, but no provider-downloaded native data file is included in this package.",
+    "ERA5 supports NetCDF and CSV delivery, but downloads require using the Copernicus service and accepting its terms."
+  ]
+}

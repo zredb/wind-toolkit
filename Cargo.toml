@@ -1,0 +1,20 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/wind-core",
+    "crates/wind-io",
+    "crates/wind-render",
+    "crates/wind-app",
+]
+default-members = ["crates/wind-app"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+license = "MIT OR Apache-2.0"
+rust-version = "1.85"
+
+[workspace.dependencies]
+wind-core = { path = "crates/wind-core" }
+wind-io = { path = "crates/wind-io" }
+wind-render = { path = "crates/wind-render" }

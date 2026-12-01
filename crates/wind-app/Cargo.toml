@@ -1,0 +1,10 @@
+[package]
+name = "wind-app"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+wind-core.workspace = true
+wind-render.workspace = true
